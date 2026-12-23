@@ -6,12 +6,12 @@ import { BsGooglePlay } from "react-icons/bs";
 
 const Hero = () => {
     return (
-        <div className='hero-main relative w-full h-screen bg-black border-b border-solid border-[#e1e1e1]'>
+        <div id='home' className='bg-white hero-main relative w-full h-screen bg-black border-b border-solid border-[#e1e1e1] overflow-hidden'>
             <Navbar/>
-            <img src={bg} className='w-full h-full object-cover' />
-            <div className="content absolute left-0 top-0 w-full h-screen p-20 pt-[170px]">
-                <div className="max-w-[48ch]">
-                    <TextArea size={40} weight={600}>A healthier you <span className='text-[#0088ff]'>starts with better hydration.</span> Your daily wellness starts here.</TextArea>
+            <img src={bg} className='absolute left-0 top-0 w-full h-full object-cover hero-bg' />
+            <div className="content relative w-full h-screen p-20 pt-[170px] z-10">
+                <div className="txt-wrap max-w-[48ch]">
+                    <TextArea className='hero-txt' size={40} weight={600}>A healthier you <span className='text-[#0088ff]'>starts with better hydration.</span> Your daily wellness starts here.</TextArea>
                     <button className="CTA flex bg-black items-center gap-3 border border-solid border-[#e1e1e1] rounded-full px-3.75 py-2.5 mt-5">
                         <BsGooglePlay size={20} color='#fff'/>
                         <TextArea size={15} weight={500} color='#fff'>Get it on Google Play</TextArea>

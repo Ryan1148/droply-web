@@ -27,9 +27,9 @@ const Features = () => {
   }
 
   return (
-    <div className='features-main w-full bg-[#fff] pt-[200px] pb-20'>
-      <div className="px-20">
-        <TextArea size={60} weight={700}>Features</TextArea>
+    <div id="features" className='features-main w-full bg-[#fff] pt-[200px] pb-20'>
+      <div className="feature-wrap px-20">
+        <TextArea className='feature-txt' size={60} weight={700}>Features</TextArea>
       </div>
       <div ref={carousalRef} className="cards mt-10 flex gap-10 overflow-x-auto px-20">
         {FEATURES_DATA.map((item) => (

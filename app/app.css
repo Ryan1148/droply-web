@@ -5,8 +5,10 @@
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
-/* html,
-body {} */
+html,
+body {
+  scroll-behavior: smooth;
+}
 
 .features-main .cards::-webkit-scrollbar{
   display: none;

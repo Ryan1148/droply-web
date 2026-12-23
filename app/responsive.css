@@ -1,0 +1,125 @@
+@media (max-width:1500px) {
+    .hero-main .content{
+        padding-right: 60px;
+        padding-left: 60px;
+    }
+    .txt-wrap{
+        max-width: 35ch;
+    }
+    .hero-txt{
+        font-size: 30px !important;
+    }
+}
+@media (max-width:1200px) {
+    .hero-main .content{
+        padding-right: 50px;
+        padding-left: 50px;
+    }
+    .design-main{
+        padding-right: 50px;
+        padding-left: 50px;
+    }
+    /* .design-wrap{
+        padding-right: 50px;
+        padding-left: 50px;
+    } */
+    .design-txt{
+        font-size: 30px !important;
+    }
+    .txt-wrap{
+        max-width: 30ch;
+    }
+    .hero-txt{
+        font-size: 24px !important;
+    }
+    .design-main .card{
+        height: 800px;
+    }
+    .features-main .cards{
+        padding-right: 50px;
+        padding-left: 50px;
+    }
+    .feature-wrap{
+        padding-right: 50px;
+        padding-left: 50px;
+    }
+}
+@media (max-width:900px) {
+    .more{
+        display: block;
+    }
+    .nav-items{
+        display: none;
+    }
+    .features-main .cards .card .canvas{
+        width: 800px !important;
+    }
+    .feature-txt{
+        font-size: 50px !important;
+    }
+    .hero-bg{
+        top: 80px;
+    }
+
+    .hero-main .content{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: start;
+        padding-top: 120px;
+    }
+    .hero-main .content .txt-wrap{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        max-width: 42ch;
+    }
+}
+
+@media (max-width:450px) {
+    .navbar .capsule{
+        width: 100%;
+    }
+    .hero-bg{
+        top: 110px;
+    }
+    .hero-txt{
+        font-size:20px !important;
+    }
+    .design-main{
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+    .design-main .design-txt{
+        font-size: 22px !important;
+    }
+
+    .design-main .cards{
+        margin-top: 40px;
+    }
+    .design-main .cards .card{
+        height: 400px;
+    }
+    .features-main{
+        padding-top: 100px;
+    }
+    .features-main .feature-wrap{
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+    .features-main .cards{
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+    .features-main .cards .card .canvas {
+        width: 400px !important;
+    }
+    .privacy-main{
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+    .ptxt{
+        font-size: 24px !important;
+    }
+}
