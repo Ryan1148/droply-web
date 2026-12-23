@@ -7,3 +7,23 @@
 
 /* html,
 body {} */
+
+.features-main .cards::-webkit-scrollbar{
+  display: none;
+}
+
+.action-btn{
+  background-color: white;
+  width: 60px;
+  height: 40px;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.2s ease-in;
+}
+.action-btn:active{
+  transform: scale(0.9);
+  filter: brightness(0.9);
+}

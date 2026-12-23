@@ -4,12 +4,12 @@ export const FEATURES_DATA = [
     {
         id:1,
         img:APP_IMAGES.feature1,
-        desc:"Your hydration habits, at a glance. Explore your last 7 days of activity and see how well you're performing.",
+        desc:"Customize your cup sizes that fit your routine and log every sip with ease.",
     },
     {
         id:2,
         img:APP_IMAGES.feature2,
-        desc:"Customize your cup sizes that fit your routine and log every sip with ease.",
+        desc:"Your hydration habits, at a glance. Explore your last 7 days of activity and see how well you're performing.",
     },
     {
         id:3,

@@ -12,9 +12,9 @@ const Navbar = () => {
                 </div>
                 <div className="flex items-center gap-10">
                     <TextArea weight={500} size={16}>Home</TextArea>
-                    <TextArea weight={500} size={16}>Features</TextArea>
                     <TextArea weight={500} size={16}>Design</TextArea>
-                    <TextArea weight={500} size={16}>About Us</TextArea>
+                    <TextArea weight={500} size={16}>Features</TextArea>
+                    <TextArea weight={500} size={16}>Privacy</TextArea>
                 </div>
             </div>
         </div>

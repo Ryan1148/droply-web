@@ -6,7 +6,7 @@ import { BsGooglePlay } from "react-icons/bs";
 
 const Hero = () => {
     return (
-        <div className='hero-main relative w-screen h-screen bg-black border-b border-solid border-[#e1e1e1]'>
+        <div className='hero-main relative w-full h-screen bg-black border-b border-solid border-[#e1e1e1]'>
             <Navbar/>
             <img src={bg} className='w-full h-full object-cover' />
             <div className="content absolute left-0 top-0 w-full h-screen p-20 pt-[170px]">
