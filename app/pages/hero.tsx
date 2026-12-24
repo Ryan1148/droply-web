@@ -3,11 +3,13 @@ import bg from '../assets/droply-bg.png'
 import Navbar from '~/components/Navbar'
 import TextArea from '~/components/TextArea'
 import { BsGooglePlay } from "react-icons/bs";
+import MobNav from '~/components/MobNav';
 
 const Hero = () => {
     return (
         <div id='home' className='bg-white hero-main relative w-full h-screen bg-black border-b border-solid border-[#e1e1e1] overflow-hidden'>
             <Navbar/>
+            <MobNav/>
             <img src={bg} className='absolute left-0 top-0 w-full h-full object-cover hero-bg' />
             <div className="content relative w-full h-screen p-20 pt-[170px] z-10">
                 <div className="txt-wrap max-w-[48ch]">

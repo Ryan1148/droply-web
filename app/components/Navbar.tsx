@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import TextArea from './TextArea'
 import logo from '../assets/droply_logo.png'
 import {Menu} from 'lucide-react'
@@ -24,9 +24,6 @@ const Navbar = () => {
                     <a href="#privacy">
                         <TextArea weight={500} size={16}>Privacy</TextArea>
                     </a>
-                </div>
-                <div className="more hidden">
-                    <Menu size={20} color={'#000'}/>
                 </div>
             </div>
         </div>

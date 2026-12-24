@@ -28,9 +28,6 @@
     .hero-txt{
         font-size: 24px !important;
     }
-    .design-main .card{
-        height: 800px;
-    }
     .features-main .cards{
         padding-right: 50px;
         padding-left: 50px;
@@ -39,13 +36,30 @@
         padding-right: 50px;
         padding-left: 50px;
     }
+    .features-main .cards .card{
+        flex-direction: column;
+        width: fit-content;
+        padding: 0 40px;
+        padding-top: 30px;
+        padding-bottom: 50px;
+    }
+    .features-main .cards .card .ftxt{
+        font-size: 20px !important;
+        text-align: center;
+    }
+    .footer .content{
+        padding: 40px;
+    }
 }
 @media (max-width:900px) {
+    .navbar{
+        display: none;
+    }
+    .mobnav{
+        display: flex;
+    }
     .more{
         display: block;
-    }
-    .nav-items{
-        display: none;
     }
     .features-main .cards .card .canvas{
         width: 800px !important;
@@ -54,7 +68,11 @@
         font-size: 50px !important;
     }
     .hero-bg{
-        top: 80px;
+        top: 100px !important;
+    }
+
+    .hero-main{
+        height: 1000px;
     }
 
     .hero-main .content{
@@ -62,7 +80,7 @@
         justify-content: center;
         text-align: center;
         align-items: start;
-        padding-top: 120px;
+        padding: 150px 40px 0 40px;
     }
     .hero-main .content .txt-wrap{
         display: flex;
@@ -71,13 +89,57 @@
         align-items: center;
         max-width: 42ch;
     }
+    .design-main {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+    .design-txt{
+        font-size: 22px !important;
+    }
+    .design-main .cards{
+        margin-top: 80px;
+    }
+    .design-main .cards .card{
+        height: 500px;
+    }
+
+    .feature-wrap{
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+    .features-main .cards {
+        padding-right: 20px;
+        padding-left: 20px;
+        gap: 20px;
+    }
+    .ftxtwrap{
+        max-width: 70ch;
+        margin-bottom: 20px;
+    }
+    .privacy-main{
+        padding: 40px;
+    }
+    .ptxt{
+        font-size: 32px !important;
+    }
+    .footitems{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 100px;
+    }
+    .footer .content{
+        padding: 40px;
+    }
+    .footer .foot-desc{
+        font-size: 16px !important;
+    }
 }
 
-@media (max-width:450px) {
+@media (max-width:500px) {
     .privacy-main{
         padding-bottom: 0;
     }
-    .navbar .capsule{
+    .mobnav .capsule{
         width: 100%;
     }
     .hero-bg{
@@ -91,7 +153,7 @@
         padding-left: 20px;
     }
     .design-main .design-txt{
-        font-size: 22px !important;
+        font-size: 20px !important;
     }
 
     .design-main .cards{

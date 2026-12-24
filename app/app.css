@@ -10,6 +10,10 @@ body {
   scroll-behavior: smooth;
 }
 
+img{
+  pointer-events: none;
+}
+
 .features-main .cards::-webkit-scrollbar{
   display: none;
 }
@@ -28,4 +32,11 @@ body {
 .action-btn:active{
   transform: scale(0.9);
   filter: brightness(0.9);
+}
+.more{
+  transition: 0.2s ease-in-out;
+}
+.more:active{
+  transform: scale(0.9);
+  filter: brightness(1.1);
 }
