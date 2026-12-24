@@ -30,6 +30,27 @@ export function Layout({ children }: { children: React.ReactNode }) {
   );
 }
 
+export const links = () => {
+  return [
+    {
+      rel: 'icon',
+      type: 'image/png',
+      sizes: '96x96',
+      href: '/favicon.png'
+    }
+  ]
+}
+
+export const meta = ({} : Route.MetaArgs) =>{
+  return[
+    {title:'Droply | Water Reminder'},
+    {
+      name:'description',
+      content:'Stay Hydrated Stay Healthy'
+    }
+  ]
+}
+
 export default function App() {
   return <Outlet />;
 }
