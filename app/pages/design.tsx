@@ -1,8 +1,5 @@
 import React from 'react'
-import Canvas from '~/components/Canvas'
 import TextArea from '~/components/TextArea'
-import logo from '../assets/droply_transparent_white.png'
-import iconGrid from '../assets/icon-grid.png'
 import iconShowcase from '../assets/icon-showcase.png'
 
 const Design = () => {
